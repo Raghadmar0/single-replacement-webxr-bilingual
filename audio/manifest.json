@@ -1,0 +1,7 @@
+{
+  "_comment": "Optional recorded narration per language. Map a step id to an mp3 in this folder, e.g. \"en\": { \"intro\": \"en/intro.mp3\" }, \"ar\": { \"intro\": \"ar/intro.mp3\" }. Step ids: intro, safety, materials, observe, setup, pourA, predictA, addIron, reactA, explain, pourB, predictB, addCopper, reactB, equation, quiz, summary. Steps without a file use the browser's speech voice for that language, and subtitles always show.",
+  "files": {
+    "en": {},
+    "ar": {}
+  }
+}

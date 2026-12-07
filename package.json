@@ -1,0 +1,11 @@
+{
+  "name": "single-replacement-webxr-lab",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Immersive bilingual (English / Arabic) WebXR chemistry lab: single replacement reactions (Fe + CuSO4). Meta Quest 3 + desktop + mobile.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --import ./tests/loader.mjs tests/run.mjs && node --import ./tests/loader.mjs tests/smoke.mjs"
+  }
+}
